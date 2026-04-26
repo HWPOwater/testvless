@@ -125,7 +125,7 @@ chatList_unreadBadgeActiveBg: #7C3AED
 chatList_unreadBadgeActiveText: #FFFFFF
 chatList_unreadBadgeInactiveBg: #4A4358
 chatList_unreadBadgeInactiveText: #FFFFFF
-chatList_reactionBadgeActiveBg: #EC4899
+chatList_reactionBadgeActiveBg: #A78BFA
 chatList_pinnedBadge: #6B5F82
 chatList_pinnedSearchBar: #28242F
 chatList_regularSearchBar: #28242F
