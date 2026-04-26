@@ -106,6 +106,7 @@ chatList_bg: #16141B
 chatList_itemSeparator: #28242F
 chatList_itemBg: #16141B
 chatList_pinnedItemBg: #1F1C26
+chatList_pinnedItemHighlightedBg: #322D3D
 chatList_itemHighlightedBg: #28242F
 chatList_itemSelectedBg: #2E1A56
 chatList_title: #EDE8F5
@@ -124,6 +125,7 @@ chatList_unreadBadgeActiveBg: #7C3AED
 chatList_unreadBadgeActiveText: #FFFFFF
 chatList_unreadBadgeInactiveBg: #4A4358
 chatList_unreadBadgeInactiveText: #FFFFFF
+chatList_reactionBadgeActiveBg: #EC4899
 chatList_pinnedBadge: #6B5F82
 chatList_pinnedSearchBar: #28242F
 chatList_regularSearchBar: #28242F
@@ -139,6 +141,12 @@ chatList_unpinnedArchiveAvatar_background_top: #4A4358
 chatList_unpinnedArchiveAvatar_background_bottom: #322D3D
 chatList_unpinnedArchiveAvatar_foreground: #C4B5FD
 chatList_onlineDot: #34D399
+chatList_storyUnseen_top: #A78BFA
+chatList_storyUnseen_bottom: #7C3AED
+chatList_storyUnseenPrivate_top: #34D399
+chatList_storyUnseenPrivate_bottom: #10B981
+chatList_storySeen_top: #5A4F70
+chatList_storySeen_bottom: #4A4358
 // ==== Messages: Freeform / Info / Controls ====
 chat_message_incoming_bubble_withWp_bg: #211E28
 chat_message_incoming_bubble_withWp_highlightedBg: #352F42
